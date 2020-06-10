@@ -1,11 +1,14 @@
-- How to contribute? [Build, Debug and/or SideLoad the Go extension](https://github.com/Microsoft/vscode-go/wiki/Building,-Debugging-and-Sideloading-the-extension-in-Visual-Studio-Code)
+## We have moved! 🏡 🚚 🏡 
 
-- [Go tools that the Go extension depends on](https://github.com/Microsoft/vscode-go/wiki/Go-tools-that-the-Go-extension-depends-on)
-- [GOPATH in the VS Code Go extension](https://github.com/Microsoft/vscode-go/wiki/GOPATH-in-the-VS-Code-Go-extension)
-- [Settings & Commands in Visual Studio Code Go extension](https://github.com/Microsoft/vscode-go/wiki/Settings-for-Visual-Studio-Code-Go-extension) 
-- [Debugging Go Code Using VS Code](https://github.com/Microsoft/vscode-go/wiki/Debugging-Go-code-using-VS-Code)
-- [Release Notes](https://github.com/Microsoft/vscode-go/wiki/Release-Notes)
+As of June 2020, our new home is https://github.com/golang/vscode-go.
+All documentation under the wiki in this project have been moved to https://github.com/golang/vscode-go/tree/master/docs
 
+Moving to the [golang GitHub organization](https://github.com/golang) brings us closer to the home of other tools
+and libraries that the Go extension depends on. We hope this will help keep the extension tightly coupled with the Go 
+language and encourage more Gophers to get involved.
 
-See the [FAQ](https://github.com/Microsoft/vscode-go/wiki/Go-with-VS-Code-FAQ-and-Troubleshooting).
-Read a [demo script](demo-script).
+For more on this, please see the below blog posts
+- [The next phase of Go experience in VS Code](https://code.visualstudio.com/blogs/2020/06/09/go-extension)
+- [VS Code Go extension joins the Go project](https://blog.golang.org/vscode-go)
+
+For questions and discussion, please join us in the [`#vscode-dev`](https://gophers.slack.com/messages/vscode-dev) Gophers Slack channel.
